@@ -1,0 +1,129 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #0f172a;
+    color: #e5e7eb;
+    margin: 0;
+    padding: 40px;
+}
+
+h1 {
+    text-align: center;
+    color: #38bdf8;
+    margin-bottom: 30px;
+}
+
+
+table {
+    width: 90%;
+    margin: auto;
+    border-collapse: collapse;
+    background-color: #020617;
+    border-radius: 14px;
+    overflow: hidden;
+    box-shadow: 0 0 25px rgba(0,0,0,0.6);
+}
+
+th {
+    background-color: #1e293b;
+    color: #38bdf8;
+    padding: 14px;
+    text-transform: uppercase;
+}
+
+td {
+    padding: 12px;
+    text-align: center;
+    border-bottom: 1px solid #1e293b;
+}
+
+tr:hover {
+    background-color: #1e293b;
+}
+
+
+.temp-critique { color: #ef4444; font-weight: bold; }
+.temp-alerte   { color: #f97316; font-weight: bold; }
+.temp-ok       { color: #22c55e; font-weight: bold; }
+
+
+.card-btn {
+    position: fixed;
+    top: 20px;
+    width: 160px;
+    height: 90px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+
+    background-color: #020617;
+    border-radius: 18px;
+    text-decoration: none;
+    font-weight: bold;
+    box-shadow: 0 0 30px rgba(0,0,0,0.6);
+    transition: 0.25s ease;
+    z-index: 1000;
+}
+
+.card-icon {
+    font-size: 28px;
+}
+
+.card-text {
+    font-size: 15px;
+}
+
+.card-historique {
+    right: 30px;
+    border: 2px solid #38bdf8;
+    color: #38bdf8;
+}
+
+.card-historique:hover {
+    background-color: #38bdf8;
+    color: #020617;
+    box-shadow: 0 0 35px rgba(56,189,248,0.7);
+    transform: translateY(-4px);
+}
+
+
+.card-retour {
+    left: 30px;
+    border: 2px solid #22c55e;
+    color: #22c55e;
+}
+
+.card-retour:hover {
+    background-color: #22c55e;
+    color: #020617;
+    box-shadow: 0 0 35px rgba(34,197,94,0.7);
+    transform: translateY(-4px);
+}
+
+
+.pagination {
+    margin-top: 30px;
+    text-align: center;
+}
+
+.pagination a {
+    display: inline-block;
+    min-width: 38px;
+    padding: 10px;
+    margin: 0 4px;
+    background-color: #1e293b;
+    color: #e5e7eb;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: bold;
+}
+
+.pagination a:hover,
+.pagination a.active {
+    background-color: #38bdf8;
+    color: #020617;
+}
+
+
