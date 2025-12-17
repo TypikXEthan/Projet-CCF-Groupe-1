@@ -1,0 +1,63 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #0f172a;
+    color: #e5e7eb;
+    margin: 0;
+    padding: 30px;
+}
+
+h1 {
+    text-align: center;
+    color: #38bdf8;
+    margin-bottom: 30px;
+}
+
+table {
+    width: 90%;
+    margin: auto;
+    border-collapse: collapse;
+    background-color: #020617;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 0 20px rgba(0,0,0,0.6);
+}
+
+th {
+    background-color: #1e293b;
+    color: #38bdf8;
+    padding: 12px;
+    font-size: 16px;
+    text-transform: uppercase;
+}
+
+td {
+    padding: 10px;
+    text-align: center;
+    border-bottom: 1px solid #1e293b;
+}
+
+/* Changer peut etre hover */
+tr:hover {
+    background-color: #1e293b;
+    transition: 0.2s;
+}
+
+
+
+.temp-critique {
+    color: #ef4444; /* rouge */
+    font-weight: bold;
+}
+
+.temp-alerte {
+    color: #f97316; /* orange */
+    font-weight: bold;
+}
+
+.temp-ok {
+    color: #22c55e; /* vert */
+    font-weight: bold;
+}
+
+
+

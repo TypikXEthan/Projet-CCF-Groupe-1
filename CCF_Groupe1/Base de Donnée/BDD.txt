@@ -1,0 +1,12 @@
+CREATE DATABASE supervision;
+USE supervision;
+
+CREATE TABLE mesures (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    salle VARCHAR(50) NOT NULL,
+    temperature FLOAT NOT NULL,
+    humidite FLOAT NOT NULL,
+    date_mesure DATETIME DEFAULT CURRENT_TIMESTAMP
+);
+
+
