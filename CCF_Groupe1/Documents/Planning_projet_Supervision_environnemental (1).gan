@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="UTF-8"?><project name="Untitled Gantt Project" company="" webLink="http://" view-date="2025-12-02" view-index="0" gantt-divider-location="351" resource-divider-location="300" version="3.3.3320" locale="fr_FR">
+    <description/>
+    <view zooming-state="default:0" id="gantt-chart">
+        <field id="tpd3" name="Nom" width="200" order="0"/>
+        <field id="tpd4" name="Date de début" width="75" order="1"/>
+        <field id="tpd5" name="Date de fin" width="75" order="2"/>
+        <field id="tpd15" name="Notes" width="20" order="3"/>
+        <option id="taskLabelUp" value="name"/>
+        <option id="taskLabelDown" value="length"/>
+        <option id="taskLabelLeft" value="resources"/>
+        <option id="taskLabelRight" value="id"/>
+        <option id="filter.completedTasks" value="false"/>
+        <option id="filter.dueTodayTasks" value="false"/>
+        <option id="filter.overdueTasks" value="false"/>
+        <option id="filter.inProgressTodayTasks" value="false"/>
+        <option id="color.recent"><![CDATA[#990099 #3333ff #ff6600 #00cc66 #33ff33 #33cc00 #99ccff #ff0000 #9999ff #f4f4f4]]></option>
+    </view>
+    <view id="resource-table">
+        <field id="0" name="Nom" width="210" order="0"/>
+        <field id="1" name="Rôle par défaut" width="86" order="1"/>
+    </view>
+    <!-- -->
+    <calendars>
+        <day-types>
+            <day-type id="0"/>
+            <day-type id="1"/>
+            <default-week id="1" name="default" sun="1" mon="0" tue="0" wed="0" thu="0" fri="0" sat="1"/>
+            <only-show-weekends value="false"/>
+            <overriden-day-types/>
+            <days/>
+        </day-types>
+    </calendars>
+    <tasks empty-milestones="true">
+        <taskproperties>
+            <taskproperty id="tpd0" name="type" type="default" valuetype="icon"/>
+            <taskproperty id="tpd1" name="priority" type="default" valuetype="icon"/>
+            <taskproperty id="tpd2" name="info" type="default" valuetype="icon"/>
+            <taskproperty id="tpd3" name="name" type="default" valuetype="text"/>
+            <taskproperty id="tpd4" name="begindate" type="default" valuetype="date"/>
+            <taskproperty id="tpd5" name="enddate" type="default" valuetype="date"/>
+            <taskproperty id="tpd6" name="duration" type="default" valuetype="int"/>
+            <taskproperty id="tpd7" name="completion" type="default" valuetype="int"/>
+            <taskproperty id="tpd8" name="coordinator" type="default" valuetype="text"/>
+            <taskproperty id="tpd9" name="predecessorsr" type="default" valuetype="text"/>
+        </taskproperties>
+        <task id="0" uid="a1543c676bbd4b79a7f0d806a866436e" name="Début projet Supervision environnemental" color="#ff0000" meeting="false" start="2025-12-15" duration="4" complete="0" expand="true"/>
+        <task id="1" uid="3f4c4af18ddd42b79dfb048af7311d9f" name="Tache Livrable De Lundi" color="#00cc66" meeting="false" start="2025-12-15" duration="1" complete="0" expand="true"/>
+        <task id="2" uid="3ace646239b541ff9554cebfb81c8c09" name="Création Cahier des charges complet" color="#00cc66" meeting="false" start="2025-12-15" duration="1" complete="0" expand="true"/>
+        <task id="3" uid="bf6df930a2e442c78ecc8dee3f7fcf1a" name="Planing" color="#00cc66" meeting="false" start="2025-12-15" duration="1" complete="0" expand="true"/>
+        <task id="4" uid="8f17201322004720a2af589b09fcf8f4" name="Répartition des rôles" color="#00cc66" meeting="false" start="2025-12-15" duration="1" complete="0" expand="true"/>
+        <task id="5" uid="571b306e9d404f1a8e9badb79946fd1d" name="Création Schéma réseau et architecture logicielle" color="#00cc66" meeting="false" start="2025-12-15" duration="1" complete="0" expand="true"/>
+        <task id="13" uid="d44f223647cb4c8da3de1c9eb4e6f5dd" name="Tache Livrable De Mardi" color="#ff6600" meeting="false" start="2025-12-16" duration="1" complete="0" expand="true"/>
+        <task id="7" uid="4b79f317e063496e9c5c45e081a12333" name="Procédure installation/configuration" color="#ff6600" meeting="false" start="2025-12-16" duration="1" complete="0" expand="true"/>
+        <task id="8" uid="6af449c3dc9a4a1083cc8c5cece4940c" name="Première version fonctionnelle partielle" color="#ff6600" meeting="false" start="2025-12-16" duration="1" complete="0" expand="true"/>
+        <task id="9" uid="ea4b9bd17efa49e9b1716b9c622d725d" name="Journal d’incidents n°1" color="#ff6600" meeting="false" start="2025-12-16" duration="1" complete="0" expand="true"/>
+        <task id="14" uid="e707fa06b8e74a008f42bc122952081c" name="Tache Livrable De Mercredi" color="#3333ff" meeting="false" start="2025-12-17" duration="1" complete="0" expand="true"/>
+        <task id="10" uid="f5dc3afb98c04923ad5a6c7968e2828e" name="Version quasi finale" color="#3333ff" meeting="false" start="2025-12-17" duration="1" complete="0" expand="true"/>
+        <task id="11" uid="434f14eb97f6460981039eb4a733922f" name="Plan de tests" color="#3333ff" meeting="false" start="2025-12-17" duration="1" complete="0" expand="true"/>
+        <task id="12" uid="d9c91b0cab7047f4ad6cbeb2c16a5022" name="Journal d’incidents n°2" color="#3333ff" meeting="false" start="2025-12-17" duration="1" complete="0" expand="true"/>
+        <task id="15" uid="e40c0c6bd97943678940790284353858" name="Tache Livrable De Jeudi Matin" color="#990099" meeting="false" start="2025-12-18" duration="1" complete="0" expand="true"/>
+        <task id="16" uid="56b33172717c464fa31c5b852bcc7c8f" name="Dossier final complet" color="#990099" meeting="false" start="2025-12-18" duration="1" complete="0" expand="true"/>
+        <task id="17" uid="185ffc5ab254428098d69152b970a53f" name="Plan de tests + résultats" color="#990099" meeting="false" start="2025-12-18" duration="1" complete="0" expand="true"/>
+        <task id="18" uid="96bd99e7be5a4861969614522bfe37c4" name="Recette signée" color="#990099" meeting="false" start="2025-12-18" duration="1" complete="0" expand="true"/>
+        <task id="19" uid="f08c7b1700fe4a60b2d28a83d583f8e7" name="Support de soutenance" color="#990099" meeting="false" start="2025-12-18" duration="1" complete="0" expand="true"/>
+        <task id="20" uid="1353e4153f4d43149f56425dd0ca3330" name="Soutenance orale Jeudi après-midi" color="#990099" meeting="false" start="2025-12-18" duration="1" complete="0" expand="true"/>
+    </tasks>
+    <resources>
+        <resource id="0" name="Ethan Delaporte" function="Default:1" contacts="" phone=""/>
+        <resource id="1" name="Thibaud Van heule" function="Default:0" contacts="" phone=""/>
+        <resource id="2" name="Louis Ferrand" function="Default:0" contacts="" phone=""/>
+    </resources>
+    <allocations>
+        <allocation task-id="0" resource-id="0" function="Default:1" responsible="true" load="100.0"/>
+        <allocation task-id="2" resource-id="0" function="Default:1" responsible="false" load="100.0"/>
+        <allocation task-id="4" resource-id="0" function="Default:1" responsible="false" load="100.0"/>
+        <allocation task-id="5" resource-id="0" function="Default:1" responsible="true" load="100.0"/>
+        <allocation task-id="7" resource-id="0" function="Default:1" responsible="false" load="100.0"/>
+        <allocation task-id="8" resource-id="0" function="Default:1" responsible="true" load="100.0"/>
+        <allocation task-id="9" resource-id="0" function="Default:1" responsible="true" load="100.0"/>
+        <allocation task-id="10" resource-id="0" function="Default:1" responsible="true" load="100.0"/>
+        <allocation task-id="11" resource-id="0" function="Default:1" responsible="true" load="100.0"/>
+        <allocation task-id="12" resource-id="0" function="Default:1" responsible="true" load="100.0"/>
+        <allocation task-id="19" resource-id="0" function="Default:1" responsible="false" load="100.0"/>
+        <allocation task-id="18" resource-id="0" function="Default:1" responsible="false" load="100.0"/>
+        <allocation task-id="17" resource-id="0" function="Default:1" responsible="true" load="100.0"/>
+        <allocation task-id="16" resource-id="0" function="Default:1" responsible="true" load="100.0"/>
+        <allocation task-id="0" resource-id="1" function="Default:0" responsible="false" load="100.0"/>
+        <allocation task-id="2" resource-id="1" function="Default:0" responsible="true" load="100.0"/>
+        <allocation task-id="4" resource-id="1" function="Default:0" responsible="true" load="100.0"/>
+        <allocation task-id="5" resource-id="1" function="Default:0" responsible="false" load="100.0"/>
+        <allocation task-id="7" resource-id="1" function="Default:0" responsible="false" load="100.0"/>
+        <allocation task-id="8" resource-id="1" function="Default:0" responsible="false" load="100.0"/>
+        <allocation task-id="9" resource-id="1" function="Default:0" responsible="false" load="100.0"/>
+        <allocation task-id="10" resource-id="1" function="Default:0" responsible="false" load="100.0"/>
+        <allocation task-id="11" resource-id="1" function="Default:0" responsible="false" load="100.0"/>
+        <allocation task-id="12" resource-id="1" function="Default:0" responsible="false" load="100.0"/>
+        <allocation task-id="19" resource-id="1" function="Default:0" responsible="true" load="100.0"/>
+        <allocation task-id="18" resource-id="1" function="Default:0" responsible="false" load="100.0"/>
+        <allocation task-id="17" resource-id="1" function="Default:0" responsible="false" load="100.0"/>
+        <allocation task-id="16" resource-id="1" function="Default:0" responsible="false" load="100.0"/>
+        <allocation task-id="0" resource-id="2" function="Default:0" responsible="false" load="100.0"/>
+        <allocation task-id="3" resource-id="2" function="Default:0" responsible="true" load="100.0"/>
+        <allocation task-id="4" resource-id="2" function="Default:0" responsible="false" load="100.0"/>
+        <allocation task-id="7" resource-id="2" function="Default:0" responsible="true" load="100.0"/>
+        <allocation task-id="8" resource-id="2" function="Default:0" responsible="false" load="100.0"/>
+        <allocation task-id="9" resource-id="2" function="Default:0" responsible="false" load="100.0"/>
+        <allocation task-id="10" resource-id="2" function="Default:0" responsible="false" load="100.0"/>
+        <allocation task-id="11" resource-id="2" function="Default:0" responsible="false" load="100.0"/>
+        <allocation task-id="12" resource-id="2" function="Default:0" responsible="false" load="100.0"/>
+        <allocation task-id="19" resource-id="2" function="Default:0" responsible="false" load="100.0"/>
+        <allocation task-id="18" resource-id="2" function="Default:0" responsible="true" load="100.0"/>
+        <allocation task-id="17" resource-id="2" function="Default:0" responsible="false" load="100.0"/>
+        <allocation task-id="16" resource-id="2" function="Default:0" responsible="false" load="100.0"/>
+    </allocations>
+    <vacations/>
+    <previous/>
+    <roles roleset-name="Default"/>
+</project>

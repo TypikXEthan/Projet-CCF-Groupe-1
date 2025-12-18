@@ -1,0 +1,4 @@
+A modifier ou verifier avant utilisation 
+IP du serveur
+Nom Du capteur
+Nom du ssid et mot de passe  
